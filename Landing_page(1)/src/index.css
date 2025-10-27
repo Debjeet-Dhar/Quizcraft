@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+
+@font-face {
+    font-family: font1;
+    src: url(./assets/font/14d7ce3e41dcbb66-s.p.woff2);
+}
+
+@font-face {
+    font-family: font2;
+    src: url(./assets/font/1b0b3615811be75b2no-s.p.woff2);
+}
+
+@font-face {
+    font-family: font3;
+    src: url(./assets/font/c92e08b5316929793no-s.p.woff2);
+}
+
+@font-face {
+    font-family: font4;
+    src: url(./assets/font/e4af272ccee01ff04no-s.p.woff2);
+}
+
+@font-face {
+    font-family: font5;
+    src: url(./assets/font/e8b276476c0ac6fa5no-s.p.woff2);
+}
+
+html,body{
+    scroll-behavior: smooth;
+}
+
